@@ -1,0 +1,5 @@
+- Sum of first n natural numbers.
+  - Without for loop.
+- Fibonnachi series (with array not recursion).
+  - Brute force.
+  - Space optimised O(1) (without extra array).

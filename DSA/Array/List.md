@@ -1,2 +1,0 @@
-- Sum of first n natural numbers.
-    - Without for loop.
